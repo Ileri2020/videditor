@@ -1,0 +1,41 @@
+# Media files
+*.mp4
+*.mp3
+*.avi
+*.mov
+*.wav
+
+# Directories with media
+cuts/
+temp_audio.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test outputs
+debug*.txt
+out.txt
+test_*.mp4

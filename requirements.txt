@@ -1,0 +1,5 @@
+google-generativeai
+google-genai
+cloudinary
+python-dotenv
+yt-dlp
